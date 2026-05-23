@@ -1,0 +1,13 @@
+language: "id"  # Bahasa review (id = Indonesia, en = English)
+
+reviews:
+  auto_review:
+    enabled: true       # Review otomatis setiap PR baru
+    drafts: false       # Jangan review draft PR
+  
+  path_filters:
+    - "!**/*.md"        # Abaikan file markdown
+    - "!**/*.lock"      # Abaikan lock files
+    - "src/**"          # Fokus review di folder src
+
+  review_profile: "chill"  # "chill" = santai, "assertive" = strict
